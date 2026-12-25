@@ -105,15 +105,12 @@ As soon as the first message not starting with `#` is sent, thinking mode is exi
 
 ## 3. Update - it works
 
-## 1. YouTube example
-
-<img src="assets/youtube.png">
 
 ### A little excerpt of the "Thinking process"
 
 <img src=assets/youtube2.png>
 
-## 2. Think wisely!
+## Thinking
 
 <img src=assets/think.png>
 
